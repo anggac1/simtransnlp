@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIM-TRANS — Sistem Informasi Manajemen Transisi Ketenagakerjaan & Deteksi Greenwashing</title>
+    <!-- Google Fonts for Swiss Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pkm-theme">
+
+    <!-- 🏛️ HEADER SECTION: COMPETITION HEADER -->
+    <header class="dashboard-header">
+        <div class="header-content">
+            <div class="header-left">
+                <div class="info-row">
+                    <span class="info-label">ID Tim</span>
+                    <span class="info-colon">:</span>
+                    <span class="info-value">SD2026030000031</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Subtema</span>
+                    <span class="info-colon">:</span>
+                    <span class="info-value">Transisi Ketenagakerjaan Sirkular</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Topik</span>
+                    <span class="info-colon">:</span>
+                    <span class="info-value">Deteksi Greenwashing & Mitigasi Spasial</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="logo-container">
+                    <!-- DIKTISAINTEK BERDAMPAK LOGO -->
+                    <div class="logo-item">
+                        <svg class="logo-svg" viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="translate(5, 5)">
+                                <path
+                                    d="M 15 5 C 22 5, 27 10, 27 17 C 27 24, 20 28, 15 28 C 10 28, 5 22, 5 15 C 5 8, 11 3, 17 3 C 24 3, 29 9, 28 16"
+                                    fill="none" stroke="#00a8e8" stroke-width="3" stroke-linecap="round" />
+                                <path d="M 12 10 C 16 10, 20 13, 20 17 C 20 21, 16 23, 12 23 C 8 23, 7 19, 8 16"
+                                    fill="none" stroke="#f39c12" stroke-width="2.5" stroke-linecap="round" />
+                            </g>
+                            <text x="42" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5"
+                                font-weight="900" fill="#0072bc">DIKTISAINTEK</text>
+                            <text x="42" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5"
+                                font-weight="900" fill="#00a8e8">BERDAMPAK</text>
+                        </svg>
+                    </div>
+                    <!-- BELMAWA LOGO -->
+                    <div class="logo-item">
+                        <svg class="logo-svg" viewBox="0 0 110 40" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="translate(5, 8)" stroke="#0b3e61" stroke-width="2" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="7" stroke-dasharray="3 3" />
+                                <path d="M 12 5 L 12 2 M 12 19 L 12 22 M 5 12 L 2 12 M 19 12 L 22 12" />
+                                <path d="M 12 12 L 17 8 M 12 12 L 7 16" stroke="#f39c12" />
+                            </g>
+                            <text x="32" y="24" font-family="Georgia, serif" font-size="15" font-weight="bold"
+                                font-style="italic" fill="#0b3e61">Belmawa</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="status-container">
+                    <span class="status-dot pulsing"></span>
+                    <span class="status-value">SISTEM AKTIF</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 🌅 HERO BANNER SECTION -->
+    <div class="hero-banner">
+        <div class="banner-bg">
+            <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="sky-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#bfeeff" />
+                        <stop offset="100%" stop-color="#e2f6fc" />
+                    </linearGradient>
+                    <linearGradient id="hill-grad-1" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#a4db44" />
+                        <stop offset="100%" stop-color="#72af23" />
+                    </linearGradient>
+                    <linearGradient id="hill-grad-2" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#c2ee65" />
+                        <stop offset="100%" stop-color="#8bc735" />
+                    </linearGradient>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#sky-grad)" />
+
+                <!-- Clouds -->
+                <path d="M 150 60 Q 170 40 190 60 Q 210 40 230 60 Q 250 60 250 80 L 150 80 Z" fill="#ffffff"
+                    opacity="0.6" />
+                <path d="M 800 50 Q 825 25 850 50 Q 875 25 900 50 Q 925 50 925 75 L 800 75 Z" fill="#ffffff"
+                    opacity="0.5" />
+
+                <!-- Distant Hills -->
+                <path d="M -50 220 Q 250 100 550 220 Z" fill="url(#hill-grad-1)" opacity="0.7" />
+                <path d="M 450 220 Q 800 110 1150 220 Z" fill="url(#hill-grad-1)" opacity="0.8" />
+
+                <!-- Foreground Hills -->
+                <path d="M 150 220 Q 500 130 850 220 Z" fill="url(#hill-grad-2)" />
+                <path d="M -100 220 Q 150 150 400 220 Z" fill="url(#hill-grad-2)" />
+                <path d="M 750 220 Q 1000 140 1250 220 Z" fill="url(#hill-grad-2)" />
+
+                <!-- Solar Panel -->
+                <g transform="translate(160, 165) scale(0.5)">
+                    <polygon points="20,60 80,60 95,90 5,90" fill="#2c3e50" stroke="#ffffff" stroke-width="2" />
+                    <line x1="20" y1="60" x2="5" y2="90" stroke="#ffffff" stroke-width="1.5" />
+                    <line x1="40" y1="60" x2="35" y2="90" stroke="#ffffff" stroke-width="1.5" />
+                    <line x1="60" y1="60" x2="65" y2="90" stroke="#ffffff" stroke-width="1.5" />
+                    <line x1="80" y1="60" x2="95" y2="90" stroke="#ffffff" stroke-width="1.5" />
+                    <line x1="12" y1="75" x2="88" y2="75" stroke="#ffffff" stroke-width="1.5" />
+                    <line x1="50" y1="90" x2="50" y2="110" stroke="#7f8c8d" stroke-width="4" />
+                </g>
+
+                <!-- Windmills -->
+                <g transform="translate(80, 95) scale(0.65)">
+                    <line x1="0" y1="0" x2="0" y2="130" stroke="#ffffff" stroke-width="4" />
+                    <g class="windmill-blades">
+                        <circle cx="0" cy="0" r="4" fill="#bdc3c7" />
+                        <path d="M 0 0 L 0 -50 L 5 -50 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                        <path d="M 0 0 L 43 25 L 40 30 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                        <path d="M 0 0 L -43 25 L -40 30 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                    </g>
+                </g>
+                <g transform="translate(1080, 80) scale(0.8)">
+                    <line x1="0" y1="0" x2="0" y2="150" stroke="#ffffff" stroke-width="5" />
+                    <g class="windmill-blades">
+                        <circle cx="0" cy="0" r="5" fill="#bdc3c7" />
+                        <path d="M 0 0 L 0 -70 L 6 -70 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                        <path d="M 0 0 L 60 35 L 56 42 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                        <path d="M 0 0 L -60 35 L -56 42 L 0 0 Z" fill="#ffffff" stroke="#bdc3c7" stroke-width="0.5" />
+                    </g>
+                </g>
+            </svg>
+        </div>
+
+        <div class="banner-content">
+            <h1 class="banner-title">SIM-TRANS</h1>
+            <h2 class="banner-subtitle">Sistem Informasi Mitigasi Ketenagakerjaan</h2>
+            <div class="banner-tagline-container">
+                <span class="banner-tagline">Platform Audit Transparansi ESG Korporasi dan Rekomendasi Industri Sirkular
+                    Padat Karya</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN DASHBOARD GRID -->
+    <main class="dashboard-grid">
+
+        <!-- 📍 SECTION 1: GEOSPATIAL MODULE (MAP & TOP 5 TABLE) -->
+        <section class="grid-span-12 section-container" id="geospatial-module">
+            <div class="map-table-main-card">
+                <div class="map-table-header">
+                    <h2>Peta Distribusi Spatial Mismatch</h2>
+                </div>
+
+                <div class="map-table-grid">
+                    <!-- Left: Interactive Map Container -->
+                    <div class="map-section">
+                        <div class="map-legend-row">
+                            <div class="map-legend-title">National Heatmap & Supply Routing</div>
+                            <div class="map-legend-items">
+                                <div class="legend-item"><span class="legend-dot dot-pltu"></span> PLTU (LOC Points)
+                                </div>
+                                <div class="legend-item"><span class="legend-dot dot-green"></span> Green Circular
+                                    Cluster</div>
+                                <div class="legend-item"><span class="legend-dot dot-routing"></span> Rute Logistik
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Geographically Accurate SVG Map of Indonesia -->
+                        <div class="svg-map-wrapper">
+                            <svg id="indonesia-map" viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="map-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0, 0, 0, 0.02)"
+                                            stroke-width="1" />
+                                    </pattern>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#map-grid)" />
+
+                                <!-- Background Geographic Map Image -->
+                                <image href="peta-indonesia.png" x="0" y="15" width="1000" height="390"
+                                    preserveAspectRatio="xMidYMid meet" />
+
+                                <!-- Geographically Accurate SVG Island Paths -->
+                                <!-- Sumatera -->
+                                <path id="island-sumatera" class="map-island"
+                                    d="M 57,98 C 61,94 67,87 75,82 C 82,78 88,78 95,83 C 101,88 107,89 113,84 C 121,78 128,73 135,77 C 141,81 146,88 152,93 C 158,98 165,105 172,112 C 178,118 185,125 192,132 C 198,138 205,145 212,152 C 218,158 225,165 232,172 C 238,178 245,185 252,192 C 258,198 265,205 272,212 C 278,218 285,225 292,232 C 295,235 298,239 295,242 C 292,245 287,247 283,245 C 278,242 274,238 269,241 C 264,244 260,249 255,247 C 250,245 246,240 241,240 C 236,240 231,244 226,243 C 221,241 218,236 213,236 C 208,236 203,240 198,239 C 193,237 190,232 185,231 C 180,230 175,234 170,233 C 165,231 162,226 157,225 C 152,224 147,228 142,227 C 137,225 134,220 129,219 C 124,218 119,222 114,221 C 109,219 106,214 101,213 C 96,212 91,216 86,215 C 81,213 78,208 73,207 C 68,206 63,210 58,209 C 53,207 50,202 46,198 C 42,194 39,188 37,182 C 35,176 36,170 35,164 C 34,158 32,152 32,146 C 32,140 34,134 35,128 C 36,122 38,116 41,111 C 44,106 52,102 57,98 Z" />
+
+                                <!-- Jawa -->
+                                <path id="island-jawa" class="map-island"
+                                    d="M 285,255 C 295,255 310,258 325,260 C 340,262 355,264 370,267 C 385,270 400,272 415,275 C 430,278 445,281 460,284 C 470,286 480,288 485,288 C 490,288 492,292 488,295 C 484,298 475,298 465,297 C 455,296 445,295 435,295 C 425,295 415,298 405,298 C 395,298 385,295 375,295 C 365,295 355,298 345,298 C 335,298 325,295 315,295 C 305,295 295,292 288,288 C 281,284 278,278 275,272 C 272,266 275,260 280,257 C 285,254 280,255 285,255 Z" />
+
+                                <!-- Kalimantan -->
+                                <path id="island-kalimantan" class="map-island"
+                                    d="M 360,110 C 375,100 395,95 415,95 C 435,95 450,105 460,115 C 470,125 475,140 478,155 C 481,170 488,185 480,195 C 472,205 455,202 445,205 C 435,208 425,215 415,215 C 405,215 395,208 385,205 C 375,202 365,205 355,200 C 345,195 338,185 335,175 C 332,165 335,150 338,140 C 341,130 350,120 360,110 Z" />
+
+                                <!-- Sulawesi -->
+                                <path id="island-sulawesi" class="map-island"
+                                    d="M 505,145 C 510,140 520,135 530,135 C 540,135 550,130 560,130 C 570,130 580,135 585,140 C 590,145 585,150 575,150 C 565,150 555,155 550,160 C 545,165 545,175 550,180 C 555,185 565,190 570,195 C 575,200 572,205 565,208 C 558,211 550,208 545,212 C 540,216 538,225 535,230 C 532,235 525,235 522,230 C 519,225 520,215 522,205 C 524,195 528,190 525,180 C 522,170 515,165 510,160 C 505,155 500,150 505,145 Z" />
+
+                                <!-- Papua -->
+                                <path id="island-papua" class="map-island"
+                                    d="M 735,210 C 740,200 750,195 760,195 C 770,195 780,200 790,205 C 800,210 810,212 820,210 C 830,208 840,212 850,215 C 860,218 870,225 880,228 C 890,231 900,235 910,240 C 920,245 925,252 920,258 C 915,264 905,266 895,265 C 885,264 875,266 865,268 C 855,270 845,268 835,265 C 825,262 815,258 805,258 C 795,258 785,262 775,258 C 765,254 758,248 752,242 C 746,236 742,230 738,225 C 734,220 730,220 735,210 Z" />
+
+                                <!-- Bangka Belitung -->
+                                <path class="map-island-static"
+                                    d="M 233,200 C 235,198 238,202 236,205 C 234,208 230,205 233,200 Z M 258,212 C 260,210 262,214 260,216 C 258,218 256,214 258,212 Z" />
+
+                                <!-- Bali & Nusa Tenggara -->
+                                <path class="map-island-static"
+                                    d="M 466,295 C 468,295 470,297 468,299 C 466,301 464,297 466,295 Z M 480,297 C 482,297 484,299 482,301 C 480,303 478,299 480,297 Z M 500,299 C 503,299 505,301 502,304 C 499,307 497,302 500,299 Z M 532,301 C 536,301 540,304 536,306 C 532,308 530,304 532,301 Z M 575,309 C 580,309 585,312 580,315 C 575,318 570,312 575,309 Z" />
+
+                                <!-- Riau Islands -->
+                                <circle id="island-kep-riau" cx="210" cy="180" r="10" class="map-island-circle" />
+
+                                <!-- LOC Points (Coal Power Plants) -->
+                                <circle cx="282" cy="260" r="5" class="pltu-point" data-name="PLTU Suralaya" />
+                                <circle cx="345" cy="282" r="5" class="pltu-point" data-name="PLTU Adipala Cilacap" />
+                                <circle cx="435" cy="282" r="5" class="pltu-point" data-name="PLTU Paiton" />
+                                <circle cx="220" cy="215" r="5" class="pltu-point" data-name="PLTU Bukit Asam" />
+
+                                <!-- Green Circular Clusters -->
+                                <circle cx="545" cy="185" r="6" class="green-point"
+                                    data-name="Morowali Industrial Park" />
+                                <circle cx="305" cy="264" r="6" class="green-point"
+                                    data-name="Karawang Circular Battery Hub" />
+                                <circle cx="745" cy="210" r="6" class="green-point"
+                                    data-name="Sorong Circular Tech Zone" />
+
+                                <!-- Dynamic Routing Lines -->
+                                <path id="route-line-1" class="routing-path" d="M 545,185 Q 420,225 305,264" />
+                                <path id="route-line-2" class="routing-path" d="M 305,264 Q 520,230 745,210" />
+                                <path id="route-line-3" class="routing-path" d="M 545,185 Q 645,195 745,210" />
+
+                                <!-- Label Overlays -->
+                                <text x="100" y="115" class="map-label">SUMATERA</text>
+                                <text x="355" y="95" class="map-label">KALIMANTAN</text>
+                                <text x="280" y="335" class="map-label">JAWA</text>
+                                <text x="595" y="135" class="map-label">SULAWESI</text>
+                                <text x="820" y="185" class="map-label">PAPUA</text>
+                            </svg>
+
+                            <!-- Map Floating Tooltip -->
+                            <div id="map-tooltip" class="map-tooltip">Hover over islands or points</div>
+                        </div>
+
+                        <!-- Map Heatmap Legend -->
+                        <div class="map-legend-gradient-container">
+                            <span class="legend-text-label text-bold-brown">Tinggi</span>
+                            <div class="legend-gradient-bar"></div>
+                            <span class="legend-text-label text-bold-pink">Rendah</span>
+                        </div>
+                        <!-- Teks Info Link Flourish -->
+                        <div class="mt-1 mb-3">
+                            <p class="text-xs text-gray-500 italic text-right">
+                                *Peta Interaktif Distribusi Spasial Isu Ketenagakerjaan tiap Provinsi: 
+                                <a href="https://public.flourish.studio/visualisation/29520630/" target="_blank" rel="noopener noreferrer" class="text-[#41ab5d] hover:text-[#00441b] hover:underline font-semibold">
+                                    Lihat di sini
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Top 5 Table -->
+                    <div class="table-section">
+                        <div class="table-title-row">
+                            <h3 class="top-5-title">Provinsi Top 5 Isu Ketenagakerjaan</h3>
+                            <span class="info-badge">Klik baris untuk memetakan</span>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="swiss-table" id="priority-table">
+                                <thead>
+                                    <tr>
+                                        <th>Wilayah</th>
+                                        <th class="text-right">PDRB <span class="weight">(40%)</span></th>
+                                        <th class="text-right">TPT <span class="weight">(30%)</span></th>
+                                        <th class="text-right">NLP <span class="weight">(30%)</span></th>
+                                        <th class="text-right">Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Row 1 -->
+                                    <tr class="interactive-row active" data-region="papua-tengah" data-score="52.38">
+                                        <td class="font-bold">Papua Tengah</td>
+                                        <td class="text-right monospace">40.00</td>
+                                        <td class="text-right monospace">12.38</td>
+                                        <td class="text-right monospace">0.00</td>
+                                        <td class="text-right monospace font-bold text-highlight-green">52.38</td>
+                                    </tr>
+                                    <!-- Row 2 -->
+                                    <tr class="interactive-row" data-region="kalimantan-timur" data-score="48.75">
+                                        <td class="font-bold">Kalimantan Timur</td>
+                                        <td class="text-right monospace">17.55</td>
+                                        <td class="text-right monospace">20.33</td>
+                                        <td class="text-right monospace">10.87</td>
+                                        <td class="text-right monospace font-bold text-highlight-green">48.75</td>
+                                    </tr>
+                                    <!-- Row 3 -->
+                                    <tr class="interactive-row" data-region="jawa-barat" data-score="39.21">
+                                        <td class="font-bold">Jawa Barat</td>
+                                        <td class="text-right monospace">1.04</td>
+                                        <td class="text-right monospace">27.90</td>
+                                        <td class="text-right monospace">10.27</td>
+                                        <td class="text-right monospace font-bold text-highlight-green">39.21</td>
+                                    </tr>
+                                    <!-- Row 4 -->
+                                    <tr class="interactive-row" data-region="kep-riau" data-score="38.12">
+                                        <td class="font-bold">Kep. Riau</td>
+                                        <td class="text-right monospace">8.95</td>
+                                        <td class="text-right monospace">29.17</td>
+                                        <td class="text-right monospace">0.00</td>
+                                        <td class="text-right monospace font-bold text-highlight-green">38.12</td>
+                                    </tr>
+                                    <!-- Row 5 -->
+                                    <tr class="interactive-row" data-region="papua" data-score="30.00">
+                                        <td class="font-bold">Papua</td>
+                                        <td class="text-right monospace">0.00</td>
+                                        <td class="text-right monospace">30.00</td>
+                                        <td class="text-right monospace">0.00</td>
+                                        <td class="text-right monospace font-bold text-highlight-green">30.00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ⚙️ SECTION 3: CIRCULAR LOGIC & LOCAL TALENT SUBSTITUTION -->
+        <section class="grid-span-12 section-container" id="logic-substitution">
+            <div class="logic-substitution-grid">
+                <!-- Left: Circular Allocation Logic Tool -->
+                <div class="dashboard-card logic-card light-theme-card">
+                    <div class="card-title-group">
+                        <h3>Circular Allocation Logic Tool</h3>
+                        <p class="card-subtitle">Sistem Alokasi Bahan Baku Sirkular Mandiri untuk Wilayah Pengangguran
+                            Tinggi</p>
+                    </div>
+
+                    <div class="logic-control-panel">
+                        <div class="logic-status-row">
+                            <span class="status-title">Status Supply Chain Routing:</span>
+                            <span id="routing-status" class="status-badge badge-inactive">NON-AKTIF</span>
+                        </div>
+
+                        <div class="logic-parameter-box">
+                            <div class="parameter-item">
+                                <span class="param-name">Target Distribusi:</span>
+                                <span id="selected-target-region" class="param-val text-navy">Papua Tengah (Highest
+                                    Priority)</span>
+                            </div>
+                            <div class="parameter-item">
+                                <span class="param-name">Alokasi Komoditas:</span>
+                                <span class="param-val">Battery Scrap & Logam Daur Ulang</span>
+                            </div>
+                            <div class="parameter-item">
+                                <span class="param-name">Kapasitas Manufaktur Lokal:</span>
+                                <span class="param-val monospace text-green-dark">1,200 Ton/Bulan (Simulasi)</span>
+                            </div>
+                        </div>
+
+                        <button id="btn-trigger-routing" class="btn btn-navy-action">
+                            <span class="btn-text">PICU ALOKASI SIRKULAR</span>
+                            <span class="btn-icon">⚡</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Local Talent Substitution UI -->
+                <div class="dashboard-card substitution-card light-theme-card">
+                    <div class="card-title-group">
+                        <h3>Local Talent Substitution UI</h3>
+                        <p class="card-subtitle">Pengukuran Laju Pergantian Posisi Teknis Spesifik dari Tenaga Kerja
+                            Asing (TKA) ke Pekerja Domestik</p>
+                    </div>
+
+                    <div class="substitution-simulator">
+                        <!-- Circular Progress Gauge -->
+                        <div class="gauge-container">
+                            <svg class="gauge-svg" viewBox="0 0 120 120">
+                                <circle class="gauge-bg" cx="60" cy="60" r="50"></circle>
+                                <circle id="gauge-fill" class="gauge-value" cx="60" cy="60" r="50"
+                                    stroke-dasharray="314.15" stroke-dashoffset="204.2"></circle>
+                            </svg>
+                            <div class="gauge-center-text">
+                                <span class="gauge-number" id="substitution-rate-val">35%</span>
+                                <span class="gauge-label">Substitusi Lokal</span>
+                            </div>
+                        </div>
+
+                        <!-- Info Grid -->
+                        <div class="substitution-info-grid">
+                            <div class="sub-info-item">
+                                <span class="info-lbl">Dependensi Tenaga Kerja Asing (TKA):</span>
+                                <span class="info-val text-navy" id="tka-dependency-val">65%</span>
+                            </div>
+                            <div class="sub-info-item">
+                                <span class="info-lbl">Perkiraan Waktu Kedaulatan Mandiri:</span>
+                                <span class="info-val text-green-dark" id="sovereignty-timeline-val">5.8 Tahun</span>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Slider Control -->
+                        <div class="slider-control-box">
+                            <label for="substitution-slider" class="slider-label-row">
+                                <span>Simulasi Target Substitusi Tenaga Kerja:</span>
+                                <span class="slider-current-target" id="slider-target-display">35%</span>
+                            </label>
+                            <input type="range" id="substitution-slider" min="20" max="95" value="35"
+                                class="swiss-slider">
+                            <div class="slider-ticks">
+                                <span>20% (Kritis)</span>
+                                <span>60% (Transisi)</span>
+                                <span>95% (Kedaulatan)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🔍 SECTION 4: ESG SOCIAL CREDIBILITY & GREENWASHING INDEX (NLP MODULE) -->
+        <section class="grid-span-12 section-container" id="nlp-module">
+            <div class="nlp-layout-grid">
+                <!-- Left Column: Linguistic Inflation Panel (POS Tagging UI) -->
+                <div class="dashboard-card nlp-card light-theme-card">
+                    <div class="card-title-group">
+                        <h3>Linguistic Inflation Panel (POS Tagging UI)</h3>
+                        <p class="card-subtitle">Analisis Frasa Subjektif (Puffery Words) Tanpa Metrik Kuantitatif
+                            Lingkungan</p>
+                    </div>
+
+                    <div class="corporation-selector">
+                        <button class="corp-tab active" data-corp="alpha">Sektor Ekstraktif Alpha</button>
+                        <button class="corp-tab" data-corp="beta">Sektor Ekstraktif Beta</button>
+                    </div>
+
+                    <div class="pos-tagger-box">
+                        <div class="tagger-header">
+                            <span class="tagger-title">ESG Sustainability Statement Corpus</span>
+                            <span class="tagger-lang">Model: IndoBERT-base-POS</span>
+                        </div>
+                        <div class="tagger-content" id="nlp-text-corpus">
+                            <!-- Text loaded dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Frequency Table of Puffery Words -->
+                    <div class="puffery-table-wrapper">
+                        <h4>Daftar Frekuensi Kata Sifat Inflatif (Puffery Adjectives)</h4>
+                        <table class="puffery-table" id="puffery-words-table">
+                            <thead>
+                                <tr>
+                                    <th>Kata Sifat (Adjective)</th>
+                                    <th>Kategori NLP</th>
+                                    <th class="text-right">Frekuensi Corpus</th>
+                                    <th class="text-right">Skor Inflasi Frasa</th>
+                                </tr>
+                            </thead>
+                            <tbody id="puffery-table-body">
+                                <!-- Loaded dynamically via JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Right Column: Sentiment Discrepancy Score (SDS) Radar Chart -->
+                <div class="dashboard-card chart-card light-theme-card">
+                    <div class="card-title-group">
+                        <h3>Sentiment Discrepancy Score (SDS)</h3>
+                        <p class="card-subtitle">Komparasi Framing Media: Laporan Korporat vs Media Investigatif
+                            Independen</p>
+                    </div>
+
+                    <div class="chart-flex-container">
+                        <div class="svg-chart-wrapper">
+                            <svg id="sds-chart" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background lines -->
+                                <line x1="50" y1="30" x2="350" y2="30" stroke="rgba(0,0,0,0.05)" stroke-width="1" />
+                                <line x1="50" y1="75" x2="350" y2="75" stroke="rgba(0,0,0,0.05)" stroke-width="1" />
+                                <line x1="50" y1="120" x2="350" y2="120" stroke="rgba(0,0,0,0.1)" stroke-width="1"
+                                    stroke-dasharray="2 2" /> <!-- Zero Line -->
+                                <line x1="50" y1="165" x2="350" y2="165" stroke="rgba(0,0,0,0.05)" stroke-width="1" />
+                                <line x1="50" y1="210" x2="350" y2="210" stroke="rgba(0,0,0,0.05)" stroke-width="1" />
+
+                                <!-- Y Axis Labels -->
+                                <text x="40" y="34" class="chart-axis-text">+1.0</text>
+                                <text x="40" y="124" class="chart-axis-text">0.0</text>
+                                <text x="40" y="214" class="chart-axis-text">-1.0</text>
+
+                                <!-- Corporate Frame Bar -->
+                                <rect id="bar-corporate" x="120" y="120" width="45" height="0"
+                                    fill="rgba(14, 62, 95, 0.4)" stroke="#0e3e5f" stroke-width="1.5"
+                                    class="chart-bar" />
+                                <!-- Accountability Frame Bar -->
+                                <rect id="bar-accountability" x="235" y="120" width="45" height="0"
+                                    fill="rgba(211, 47, 47, 0.4)" stroke="#d32f2f" stroke-width="1.5"
+                                    class="chart-bar" />
+
+                                <!-- Values text overlay -->
+                                <text id="val-corporate" x="142.5" y="110" class="chart-val-text"
+                                    text-anchor="middle">+0.82</text>
+                                <text id="val-accountability" x="257.5" y="140" class="chart-val-text"
+                                    text-anchor="middle">-1.00</text>
+
+                                <!-- X Axis Labels -->
+                                <text x="142.5" y="230" class="chart-label-text" text-anchor="middle">Corporate
+                                    Frame</text>
+                                <text x="257.5" y="230" class="chart-label-text" text-anchor="middle">Accountability
+                                    Frame</text>
+                            </svg>
+                        </div>
+
+                        <!-- Greenwashing Red Flag Alarm Panel -->
+                        <div class="alarm-panel" id="greenwashing-alarm">
+                            <div class="alarm-header">
+                                <span class="alarm-icon">⚠️</span>
+                                <span class="alarm-title">GREENWASHING DETECTED</span>
+                            </div>
+                            <div class="alarm-body">
+                                <div class="sds-score-display">
+                                    <span class="sds-label">Sentiment Discrepancy Score (SDS):</span>
+                                    <span class="sds-value" id="sds-value-num">+1.82</span>
+                                </div>
+                                <p class="alarm-description" id="alarm-text-desc">
+                                    Pemberitahuan Sistem: Anomali skor sentimen melebihi ambang kritis (+0.810).
+                                    Korporasi mengklaim kedaulatan pekerja penuh secara publik, namun data investigasi
+                                    lapangan mencatat konflik pemutusan hubungan kerja sepihak secara masif.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📜 SECTION 5: GREEN-CREDENTIAL PORTAL & SYSTEM PROCEDURE -->
+        <section class="grid-span-12 section-container" id="procedure-portal">
+            <div class="procedure-layout-grid">
+                <!-- Step-by-Step System Workflow -->
+                <div class="dashboard-card workflow-card light-theme-card">
+                    <div class="card-title-group">
+                        <h3>Interactive System Workflow</h3>
+                        <p class="card-subtitle">Mekanisme Logis 4 Tahap Pemrosesan Data & Mitigasi Krisis
+                            Ketenagakerjaan</p>
+                    </div>
+
+                    <div class="workflow-steps-grid">
+                        <!-- Step 1 -->
+                        <div class="workflow-step-item">
+                            <div class="step-num-badge">01</div>
+                            <div class="step-content">
+                                <h4>Web Scraping Engine</h4>
+                                <p>Automasi pengumpulan korpus teks multi-kanal dari database laporan keberlanjutan ESG
+                                    korporasi dan jaringan media independen regional secara periodik.</p>
+                            </div>
+                        </div>
+                        <!-- Step 2 -->
+                        <div class="workflow-step-item">
+                            <div class="step-num-badge">02</div>
+                            <div class="step-content">
+                                <h4>SDS Discrepancy Matrix</h4>
+                                <p>Ekstraksi polaritas sentimen dan pelabelan POS-tagging untuk mendeteksi deviasi
+                                    kualitatif antara narasi formal korporasi vs laporan ketenagakerjaan riil.</p>
+                            </div>
+                        </div>
+                        <!-- Step 3 -->
+                        <div class="workflow-step-item">
+                            <div class="step-num-badge">03</div>
+                            <div class="step-content">
+                                <h4>Spatial Mismatch Rectifier</h4>
+                                <p>Penyelarasan koordinat geografis titik pemutusan kerja sektor fosil dengan titik
+                                    alokasi rantai pasok industri hijau menggunakan basis index kerentanan wilayah.</p>
+                            </div>
+                        </div>
+                        <!-- Step 4 -->
+                        <div class="workflow-step-item">
+                            <div class="step-num-badge">04</div>
+                            <div class="step-content">
+                                <h4>Micro-Credential Registry</h4>
+                                <p>Penerbitan modul silabus kompetensi portabel berbasis kedaulatan lokal sebagai acuan
+                                    HRD industri hijau untuk menyerap tenaga kerja domestik tersertifikasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 🌍 BOTTOM BAR: CAPSULE NAVIGATION & SDGS CONTAINER -->
+    <footer class="dashboard-footer">
+        <div class="capsule-navigation">
+            <span class="capsule-pill">[ Spatial-Driven Index ]</span>
+            <span class="capsule-pill">[ NLP IndoBERT Engine ]</span>
+            <span class="capsule-pill">[ Automated ESG Audit ]</span>
+            <span class="capsule-pill">[ Local Talent Substitution ]</span>
+        </div>
+
+        <div class="sdgs-container">
+            <span class="sdgs-title">SDGs Alignments:</span>
+            <div class="sdg-badges-row">
+                <!-- SDG 8 -->
+                <div class="sdg-badge-item" style="--sdg-color: #A21942;">
+                    <span class="sdg-number">8</span>
+                    <div class="sdg-meta">
+                        <span class="sdg-name">Decent Work</span>
+                        <span class="sdg-desc">Economic Growth</span>
+                    </div>
+                </div>
+                <!-- SDG 13 -->
+                <div class="sdg-badge-item" style="--sdg-color: #3F7E44;">
+                    <span class="sdg-number">13</span>
+                    <div class="sdg-meta">
+                        <span class="sdg-name">Climate</span>
+                        <span class="sdg-desc">Action</span>
+                    </div>
+                </div>
+                <!-- SDG 16 -->
+                <div class="sdg-badge-item" style="--sdg-color: #00689D;">
+                    <span class="sdg-number">16</span>
+                    <div class="sdg-meta">
+                        <span class="sdg-name">Peace, Justice</span>
+                        <span class="sdg-desc">Strong Institutions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-meta">
+            <span>SIM-TRANS © 2026. Dikembangkan untuk Penilaian Transisi Ketenagakerjaan Nasional Rendah Emisi.</span>
+        </div>
+    </footer>
+
+    <!-- JavaScript Module -->
+    <script src="script.js"></script>
+</body>
+
+</html>
